@@ -1,0 +1,109 @@
+@import url('https://fonts.googleapis.com/css2?family=Chewy&family=Quicksand:wght@300..700&display=swap');
+/* color codes*/
+:root{
+    --bg:#fafafa;
+    --accent:#c5fad5;
+    --accent2:#e1bee7;
+    --text:#0a0a13;
+}
+/*body styles*/
+body{
+    background: var(--bg);
+    color:var(--text);
+    font-family: 'quicksand',system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.bold{
+    font-size:32px;
+}
+header i{
+    font-size:28px;
+}
+header{
+    justify-content: space-between;
+    font-family: 'chewy',system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    vertical-align: top;
+}
+.hero-section{
+    background: url("/girls1.jpg");
+    background-size:100%;
+    background-position:center;
+    background-size:cover;
+    height:300px;
+}
+.tagline{
+    width:150px;
+    line-height: 36px;
+}
+.tagline span{
+    color:var(--bg);
+}
+.link{
+    background: var(--accent);
+    padding:11px;
+    color:var(--text);
+}
+.featured img{
+    display: block;
+}
+.collection i{
+    font-size:12px;
+}
+.card{
+    position: relative;
+}
+.card img{
+    width:100%;
+    vertical-align:middle;
+}
+.card-info{
+    position: absolute;
+    bottom:0;
+    left:0;
+    background: rgba(0,0,0,.3);
+    height:10%;
+    width:100%;
+    overflow:hidden;
+    transition:all 400ms ease-in-out;
+}
+.card:hover .card-info{
+    height:50%;
+}
+.card-info p{
+    font-size:14px;
+    line-height:20px;
+    padding:5px;
+    color:var(--bg);
+}
+.head{
+    position: relative;
+}
+.head:before{
+    content:"";
+    width:50%;
+    height:1px;
+    border-radius:100%;
+    background: var(--accent2);
+    position: absolute;
+    bottom:10px;
+    left:25%;
+}
+.collection{
+    justify-content: space-between;
+}
+.about li{
+    background: var(--text);
+    color:var(--bg);
+    margin-bottom:5px;
+    padding:10px;
+    border-radius:9px;
+}
+.about i{
+    font-size:12px;
+}
+form{
+    border:1px solid rgba(0,0,0,.3);
+    padding: 20px;
+}
+form input,form textarea{
+    display: block;
+}
